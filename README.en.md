@@ -1,5 +1,7 @@
 # 🎧 Bluetooth Volume Lock
 
+📘 [Read this in Spanish](README.md)
+
 **Bluetooth Volume Lock** is an Android service that **keeps your media volume steady** when you connect Bluetooth headphones. On Android 15+ (API 34), the system automatically reduces the volume to a "safe level" when using headphones at high volume for a prolonged time.
 
 > This app solves that issue by restoring your original volume automatically — ideal for gym sessions 🏋️‍♂️ or extended headphone use.
@@ -17,7 +19,11 @@
 
 ## 📸 Screenshot
 
-*(TODO)*
+Here you can to see the problem of volume in API+34 with bluetooth and annoying notification:
+
+<p float="left">
+  <img src="screenshots/image_1.png" width="45%" />
+</p>
 
 ---
 

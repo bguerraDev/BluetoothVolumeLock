@@ -20,8 +20,11 @@
 
 ## 📸 Captura de pantalla
 
-*(TODO)*
+Aquí puedes ver la problemática de volumen en API+34 con el bluetooth y la notificación molesta:
 
+<p float="left">
+  <img src="screenshots/image_1.png" width="45%" />
+</p>
 ---
 
 ## 📦 Instalación
